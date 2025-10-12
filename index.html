@@ -52,23 +52,35 @@
                       MeuSite  
                     </h1>
                 </div>
-                <nav class="flex space-x-8">
-                    <a href="#" class="menu-link text-gray-700 hover: text-blue-600 px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-50 transition-colors duration-200">
-                        Home
+                 <nav class="bg-blue-600 text-white shadow">
+    <div class="max-w-7xl mx-auto px-4">
+      <div class="flex justify-between items-center h-16">
+        <ul class="flex space-x-8 items-center">
+          <li>
+            <a href="#" class="hover:bg-blue-700 px-4 py-2 rounded transition duration-200">Home</a>
+          </li>
 
-                    </a>
+          <!-- Dropdown Serviços -->
+          <li class="relative group">
+            <a href="#" class="hover:bg-blue-700 px-4 py-2 rounded transition duration-200">
+              Serviços
+                <i class="ph ph-caret-down submenu arrow transform transition-transform duration-300 group-hover:rotate-180"></i>
+            </a>
+            <!-- Submenu -->
+            <ul class="absolute hidden group-hover:block bg-white text-black mt-2 rounded shadow-lg w-48 z-50">
+              <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Consultoria</a></li>
+              <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Projetos</a></li>
+              <li><a href="#" class="block px-4 py-2 hover:bg-blue-100">Web Security</a></li>
+            </ul>
+          </li>
 
-                    <div class="dropdown relative">
-                        <button class="menu-link text-gray-700 hover:text-blue-600 px-4 py-2 rounded-md text-sm font-medium hover:bg-blue-50 transition-colors duration-200">  
-                       Serviços
-                        <i class="ph ph-caret-down submenu arrow"></i>
-
-                        <div class="dropdown-menu">
-                            <a href="#" class="block hover:bg-blue-200 px-4 py-2">Serviços 1</a>
-                            <a href="#" class="block hover:bg-blue-200 px-4 py-2">Serviços 2</a>
-                            <a href="#" class="block hover:bg-blue-200 px-4 py-2">Serviços 3</a>
-                        </div>
-                     
+          <li>
+            <a href="#" class="hover:bg-blue-700 px-4 py-2 rounded transition duration-200">Contato</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
 
                    
 
